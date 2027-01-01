@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "litmiq"
 version = "1.3.0"
-description = "Static security scan and CI gate for MCP servers and AI agents. Grades repositories A+ to F."
+description = "Litmiq grades and monitors MCP servers and AI agents for static security review signals, runtime tool-call policy, and dependency risk."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
