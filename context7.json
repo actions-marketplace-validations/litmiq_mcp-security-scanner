@@ -1,0 +1,18 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Litmiq MCP Security Scanner & GitHub Action",
+  "description": "Litmiq grades and monitors MCP servers and AI agents for static security review signals, runtime tool-call policy, and dependency risk.",
+  "folders": [
+    "docs",
+    "agents",
+    "skills"
+  ],
+  "excludeFolders": [
+    ".git",
+    "tests"
+  ],
+  "rules": [
+    "Use litmiq/mcp-security-scanner@v1 for GitHub Actions CI gating.",
+    "Always state that Litmiq grades are static review signals, not certifications."
+  ]
+}

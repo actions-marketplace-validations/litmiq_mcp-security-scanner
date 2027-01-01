@@ -189,3 +189,17 @@ Only `https://hooks.slack.com/` and `https://discord.com/api/webhooks/` URLs are
 ## License
 
 MIT
+
+
+## Coding Agents (Cursor, Claude Code, Context7)
+
+- **AGENTS.md snippet:** [agents/AGENTS.md](agents/AGENTS.md)
+- **Cursor rule:** [agents/cursor-litmiq-mcp-security.mdc](agents/cursor-litmiq-mcp-security.mdc)
+- **Claude Code skill:** [skills/litmiq-mcp-scan/SKILL.md](skills/litmiq-mcp-scan/SKILL.md)
+- **Context7 config:** [context7.json](context7.json)
+
+## Open Specification & Datasets
+
+- **Open Standard:** [MCP-Score v1.0](https://github.com/litmiq/mcp-score) ([litmiq.com/methodology](https://litmiq.com/methodology/))
+- **Hugging Face Dataset:** [litmiq/mcp-security-index](https://huggingface.co/datasets/litmiq/mcp-security-index) (CC-BY-4.0)
+- **Kaggle Dataset:** [litmiq/litmiq-mcp-and-ai-agent-security-index](https://www.kaggle.com/datasets/litmiq/litmiq-mcp-and-ai-agent-security-index) (CC-BY-4.0)
